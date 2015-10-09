@@ -4,7 +4,7 @@ Welcome to the GNBot wiki!
 
 * **In-depth technical details** can be found in the bachelor's thesis "*Cooperative strategies for the detection and localization of odorants with robots and artificial noses*" ([PDF](https://repositorio.uam.es/bitstream/handle/10486/662644/Garc%c3%ada_Saura_Carlos_tfg.pdf?sequence=1), [handle](http://hdl.handle.net/10486/662644), [slides PDF](https://github.com/carlosgs/GNBot/blob/master/Publications/BachelorsThesis/presentacion_TFG_robots_cooperativos.pdf)).
 
-* The **self-calibration algorithm** is explained in "*Self-calibration of a differential wheeled robot using only a gyroscope and a distance sensor*" ([PDF(http://arxiv.org/pdf/1509.02154v1), [handle](http://arxiv.org/abs/1509.02154)).
+* The **self-calibration algorithm** is explained in "*Self-calibration of a differential wheeled robot using only a gyroscope and a distance sensor*" ([PDF](http://arxiv.org/pdf/1509.02154v1), [handle](http://arxiv.org/abs/1509.02154)).
 
 *Backups of all these documents (as well as the source files) can be found [here](https://github.com/carlosgs/GNBot/tree/master/Publications)*
 
