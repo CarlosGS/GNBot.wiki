@@ -8,6 +8,9 @@ Welcome to the GNBot wiki!
 
 *Backups of all these documents (as well as the source files) can be found [here](https://github.com/carlosgs/GNBot/tree/master/Publications)*
 
+BibTeX references
+--
+
 If you find the GNBot project useful for your research, **please consider citing any of the publications**:
 * <http://arxiv.org/abs/1509.02154>
 ```
