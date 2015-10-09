@@ -1,11 +1,14 @@
 Welcome to the GNBot wiki!
 
-* Technical details on the GNBot robotic platform can be found in the bachelor's thesis "*Cooperative strategies for the detection and localization of odorants with robots and artificial noses*" ([PDF](https://repositorio.uam.es/bitstream/handle/10486/662644/Garc%c3%ada_Saura_Carlos_tfg.pdf?sequence=1), [handle](http://hdl.handle.net/10486/662644), [slides PDF](https://github.com/carlosgs/GNBot/blob/master/Publications/BachelorsThesis/presentacion_TFG_robots_cooperativos.pdf))
+* An overview can be found in "*Design Principles for Cooperative Robots with Uncertainty-Aware and Resource-Wise Adaptive Behavior*" ([PDF](http://link.springer.com/content/pdf/10.1007%2F978-3-319-09435-9_10.pdf), [mirror PDF](https://github.com/carlosgs/GNBot/blob/master/Publications/LivingMachines/designPrinciples_LM14.pdf), [handle](http://link.springer.com/chapter/10.1007/978-3-319-09435-9_10), [poster PDF](https://github.com/carlosgs/GNBot/blob/master/Publications/LivingMachines/poster_designPrinciples_LM14.pdf)).
 
-* 
+* In-depth technical details on the GNBot robotic platform can be found in the bachelor's thesis "*Cooperative strategies for the detection and localization of odorants with robots and artificial noses*" ([PDF](https://repositorio.uam.es/bitstream/handle/10486/662644/Garc%c3%ada_Saura_Carlos_tfg.pdf?sequence=1), [handle](http://hdl.handle.net/10486/662644), [slides PDF](https://github.com/carlosgs/GNBot/blob/master/Publications/BachelorsThesis/presentacion_TFG_robots_cooperativos.pdf)).
 
+* The self-calibration algorithm is explained in "*Self-calibration of a differential wheeled robot using only a gyroscope and a distance sensor*" ([PDF(http://arxiv.org/pdf/1509.02154v1), [handle](http://arxiv.org/abs/1509.02154)).
 
-If you find the GNBot project useful for your research, please consider citing one of these publications:
+*Backups of all these documents (as well as the source files) can be found [here](https://github.com/carlosgs/GNBot/tree/master/Publications)*
+
+If you find the GNBot project useful for your research, *please consider citing any of the publications*:
 * <http://arxiv.org/abs/1509.02154>
 ```
 @article{DBLP:journals/corr/Garcia-Saura15,
@@ -52,3 +55,22 @@ language={English}
 }
 ```
 
+
+
+![Photo of the GNBot swarm](https://github.com/carlosgs/GNBot/blob/master/Publications/Media/GNBot_1.0_swarm.jpg)  
+
+
+
+License  
+--
+License: **Attribution - Share Alike - Creative Commons (<http://creativecommons.org/licenses/by-sa/3.0/>)**  
+
+Author:  
+--
+Carlos Garcia Saura  
+From: Grupo de Neurocomputacion Biologica, Universidad Autonoma de madrid  
+<http://arantxa.ii.uam.es/~gnb/>
+
+Disclaimer  
+--
+This hardware/software is provided "as is", and you use the hardware/software at your own risk. Under nocircumstances shall any author be liable for direct, indirect, special, incidental, or consequential damages resulting from the use, misuse, or inability to use this hardware/software, even if the authors have been advised of the possibility of such damages.  
