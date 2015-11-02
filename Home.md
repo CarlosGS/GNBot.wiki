@@ -11,7 +11,7 @@ Welcome to the GNBot wiki!
 BibTeX references
 --
 
-If you find the GNBot project useful for your research, **please consider citing any of the publications**:
+If you find the GNBot project useful for your research, **please consider citing any of these publications**:
 * <http://arxiv.org/abs/1509.02154>
 ```
 @article{DBLP:journals/corr/Garcia-Saura15,
@@ -71,7 +71,7 @@ License: **Attribution - Share Alike - Creative Commons (<http://creativecommons
 Author:  
 --
 Carlos Garcia Saura  
-From: Grupo de Neurocomputacion Biologica, Universidad Autonoma de madrid  
+Affiliation: Grupo de Neurocomputacion Biologica, Universidad Autonoma de madrid  
 <http://arantxa.ii.uam.es/~gnb/>
 
 Disclaimer  
