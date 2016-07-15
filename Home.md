@@ -71,7 +71,7 @@ License: **Attribution - Share Alike - Creative Commons (<http://creativecommons
 Author:  
 --
 Carlos Garcia Saura  
-Affiliation: Grupo de Neurocomputacion Biologica, Universidad Autonoma de madrid  
+Affiliation: Grupo de Neurocomputacion Biologica, Universidad Autónoma de Madrid.
 <http://arantxa.ii.uam.es/~gnb/>
 
 Disclaimer  
