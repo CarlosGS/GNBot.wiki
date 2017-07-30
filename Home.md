@@ -12,7 +12,7 @@ BibTeX references
 --
 
 If you find the GNBot project useful for your research, **please consider citing any of these publications**:
-* <https://doi.org/10.1007/978-3-319-63537-8_14>
+* [Effects of Locomotive Drift in Scale-Invariant Robotic Search Strategies](https://doi.org/10.1007/978-3-319-63537-8_14)
 ```
 @Inbook{Garcia-Saura2017,
 author="Garcia-Saura, Carlos and Serrano, Eduardo and Rodriguez, Francisco B. and Varona, Pablo",
@@ -29,7 +29,8 @@ url="https://doi.org/10.1007/978-3-319-63537-8_14"
 }
 ```
 
-* <http://arxiv.org/abs/1509.02154>
+* [Self-calibration of a differential wheeled robot using only a gyroscope
+               and a distance sensor](http://arxiv.org/abs/1509.02154)
 ```
 @article{DBLP:journals/corr/Garcia-Saura15,
   author    = {Garcia-Saura, Carlos},
@@ -45,7 +46,7 @@ url="https://doi.org/10.1007/978-3-319-63537-8_14"
 }
 ```
 
-* <https://doi.org/10.1007/978-3-319-09435-9_10>
+* [Design Principles for Cooperative Robots with Uncertainty-Aware and Resource-Wise Adaptive Behavior](https://doi.org/10.1007/978-3-319-09435-9_10)
 ```
 @incollection{
 year={2014},
@@ -65,7 +66,7 @@ language={English}
 }
 ```
 
-* <https://repositorio.uam.es/handle/10486/662644>
+* [Cooperative strategies for the detection and localization of odorants with robots and artificial noses](https://repositorio.uam.es/handle/10486/662644)
 ```
 @phdthesis{garcia2014cooperative,
   title={Cooperative strategies for the detection and localization of odorants with robots and artificial noses},
