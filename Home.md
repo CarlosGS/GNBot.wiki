@@ -12,10 +12,27 @@ BibTeX references
 --
 
 If you find the GNBot project useful for your research, **please consider citing any of these publications**:
+* <https://doi.org/10.1007/978-3-319-63537-8_14>
+```
+@Inbook{Garcia-Saura2017,
+author="Garcia-Saura, Carlos and Serrano, Eduardo and Rodriguez, Francisco B. and Varona, Pablo",
+editor="Mangan, Michael and Cutkosky, Mark and Mura, Anna and Verschure, Paul F.M.J. and Prescott, Tony and Lepora, Nathan",
+title="Effects of Locomotive Drift in Scale-Invariant Robotic Search Strategies",
+bookTitle="Biomimetic and Biohybrid Systems: 6th International Conference, Living Machines 2017, Stanford, CA, USA, July 26--28, 2017, Proceedings",
+year="2017",
+publisher="Springer International Publishing",
+address="Cham",
+pages="161--169",
+isbn="978-3-319-63537-8",
+doi="10.1007/978-3-319-63537-8_14",
+url="https://doi.org/10.1007/978-3-319-63537-8_14"
+}
+```
+
 * <http://arxiv.org/abs/1509.02154>
 ```
 @article{DBLP:journals/corr/Garcia-Saura15,
-  author    = {Carlos Garc{\'{\i}}a{-}Saura},
+  author    = {Garcia-Saura, Carlos},
   title     = {Self-calibration of a differential wheeled robot using only a gyroscope
                and a distance sensor},
   journal   = {CoRR},
@@ -28,7 +45,7 @@ If you find the GNBot project useful for your research, **please consider citing
 }
 ```
 
-* <http://link.springer.com/chapter/10.1007/978-3-319-09435-9_10>
+* <https://doi.org/10.1007/978-3-319-09435-9_10>
 ```
 @incollection{
 year={2014},
@@ -42,7 +59,7 @@ title={Design Principles for Cooperative Robots with Uncertainty-Aware and Resou
 url={http://dx.doi.org/10.1007/978-3-319-09435-9_10},
 publisher={Springer International Publishing},
 keywords={Cooperative robots; search algorithms; smart sensing; adaptive behavior; low-cost robotic platform; 3D printing; open-source; machine olfaction},
-author={García-Saura, Carlos and de Borja Rodríguez, Francisco and Varona, Pablo},
+author={Garcia-Saura, Carlos and de Borja Rodriguez, Francisco and Varona, Pablo},
 pages={108-117},
 language={English}
 }
@@ -52,7 +69,7 @@ language={English}
 ```
 @phdthesis{garcia2014cooperative,
   title={Cooperative strategies for the detection and localization of odorants with robots and artificial noses},
-  author={Garc{\'\i}a Saura, Carlos},
+  author={Garcia-Saura, Carlos},
   year={2014},
   school={Universidad Autonoma de Madrid}
 }
